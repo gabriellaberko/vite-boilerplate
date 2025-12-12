@@ -1,5 +1,15 @@
+import { Education } from "./components/sections/Education.jsx";
+import { General } from "./components/sections/General.jsx";
+import { Work } from "./components/sections/Work.jsx";
+
 export const App = () => {
   return (
-    <h1>React Boilerplate</h1>
+    <>
+      <main>
+        <General />
+        <Education />
+        <Work />
+      </main>
+    </>
   )
 }

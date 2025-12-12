@@ -6,6 +6,7 @@ export const App = () => {
   return (
     <>
       <main>
+        <h1>CV</h1>
         <General />
         <Education />
         <Work />

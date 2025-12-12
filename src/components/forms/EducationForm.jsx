@@ -4,13 +4,13 @@ import { SubmitBtn } from "../buttons/SubmitBtn";
 export const EducationForm = () => {
   return (
     <form>
-      <label for="schoolName">School Name</label>
+      <label htmlFor="schoolName">School Name</label>
       <input type="text" id="schoolName" name="schoolName" required />
-      <label for="educationName">Education Name</label>
+      <label htmlFor="educationName">Education Name</label>
       <input type="text" id="educationName" name="educationName" required />
-      <label for="startDate">Start date</label>
+      <label htmlFor="startDate">Start date</label>
       <input type="date" id="startDate" name="startDate" required />
-      <label for="endDate">End date</label>
+      <label htmlFor="endDate">End date</label>
       <input type="date" id="endDate" name="endDate" />
       <SubmitBtn />
     </form>

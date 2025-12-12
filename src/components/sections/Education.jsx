@@ -1,11 +1,12 @@
 import React from "react";
 import { EditBtn } from "../buttons/EditBtn";
+import { StyledSection } from "./Section.styled";
 
 export const Education = () => {
   return (
-    <section>
-      <h2>Educationial Experience</h2>
+    <StyledSection>
+      <h2>Educational Experience</h2>
       <EditBtn />
-    </section>
+    </StyledSection>
   );
 }

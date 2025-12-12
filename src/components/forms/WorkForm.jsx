@@ -1,20 +1,31 @@
 import React from "react";
 import { SubmitBtn } from "../buttons/SubmitBtn";
+import { StyledForm, StyledFormRow, StyledLabel } from "./Form.styled";
 
 export const WorkForm = () => {
   return (
-    <form>
-      <label htmlFor="companyNames">Company Name</label>
-      <input type="text" id="companyNames" name="companyNames" required />
-      <label htmlFor="position">Position</label>
-      <input type="text" id="position" name="position" required />
-      <label htmlFor="responsibilities">Main responsibilities</label>
-      <input type="text" id="responsibilities" name="responsibilities" required />
-      <label htmlFor="startDate">Start date</label>
-      <input type="date" id="startDate" name="startDate" required />
-      <label htmlFor="endDate">End date</label>
-      <input type="date" id="endDate" name="endDate" />
+    <StyledForm>
+      <StyledFormRow>
+        <StyledLabel htmlFor="companyNames">Company Name</StyledLabel>
+        <input type="text" id="companyNames" name="companyNames" required />
+      </StyledFormRow>
+      <StyledFormRow>
+        <StyledLabel htmlFor="position">Position</StyledLabel>
+        <input type="text" id="position" name="position" required />
+      </StyledFormRow>
+      <StyledFormRow>
+        <StyledLabel htmlFor="responsibilities">Main responsibilities</StyledLabel>
+        <input type="text" id="responsibilities" name="responsibilities" required />
+      </StyledFormRow>
+      <StyledFormRow>
+        <StyledLabel htmlFor="startDate">Start date</StyledLabel>
+        <input type="date" id="startDate" name="startDate" required />
+      </StyledFormRow>
+      <StyledFormRow>
+        <StyledLabel htmlFor="endDate">End date</StyledLabel>
+        <input type="date" id="endDate" name="endDate" />
+      </StyledFormRow>
       <SubmitBtn />
-    </form>
+    </StyledForm>
   );
 }

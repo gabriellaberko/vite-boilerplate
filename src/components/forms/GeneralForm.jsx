@@ -1,5 +1,6 @@
 import React, { useState }from "react";
 import { SubmitBtn } from "../buttons/SubmitBtn";
+import { StyledForm, StyledFormRow, StyledLabel } from "./Form.styled";
 
 export const GeneralForm = ({ setGeneralInfo, generalInfo={}, setShowForm }) => {
 
@@ -17,14 +18,20 @@ export const GeneralForm = ({ setGeneralInfo, generalInfo={}, setShowForm }) => 
   }
 
   return (
-    <form onSubmit={handleSubmit} >
-      <label htmlFor="name">Name</label>
-      <input type="text" id="name" name="name" defaultValue={generalInfo.name} required />
-      <label htmlFor="email">Email</label>
-      <input type="email" id="email" name="email" defaultValue={generalInfo.email} required />
-      <label htmlFor="phone">Phone</label>
-      <input type="tel" id="phone" name="phone" defaultValue={generalInfo.phone} required />
+    <StyledForm onSubmit={handleSubmit} >
+      <StyledFormRow>
+        <StyledLabel htmlFor="name">Name:</StyledLabel>
+        <input type="text" id="name" name="name" defaultValue={generalInfo.name} required />
+      </StyledFormRow>
+      <StyledFormRow>
+        <StyledLabel htmlFor="email">Email:</StyledLabel>
+        <input type="email" id="email" name="email" defaultValue={generalInfo.email} required />
+      </StyledFormRow>
+      <StyledFormRow>
+        <StyledLabel htmlFor="phone">Phone:</StyledLabel>
+        <input type="tel" id="phone" name="phone" defaultValue={generalInfo.phone} required />
+      </StyledFormRow>
       <SubmitBtn />
-    </form>
+    </StyledForm>
   );
 }
